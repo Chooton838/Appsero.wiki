@@ -1,5 +1,5 @@
 Plugin install
 > install plugin
-active plugin
+> active plugin
 
 
